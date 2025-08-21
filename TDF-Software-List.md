@@ -16,4 +16,3 @@
 * Various web-based collaborative coding tools [browser sandboxes]
 * OpenAI API, Semantic Kernel, other APIs [emergent tech]
 * Faust, Tone.js [Digital Signal Processing / Synthesis]
-* Unity [augmented reality / virtual reality]
