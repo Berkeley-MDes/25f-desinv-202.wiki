@@ -10,7 +10,7 @@
 ### Optional (useful):
 
 * VSCode [(Visual Studio Code)](https://code.visualstudio.com)
-* [Figma](https://www.figma.com/). It will provide a creative collaboration space for us to work together, and is free for students - sign up using your Berkeley email. 
+* [Figma](https://www.figma.com/): A creative collaboration space for design communication and thinking.  Free to students - sign up using your Berkeley email [here](https://www.figma.com/education/).
 * Mural [design communication and thinking]
 * Miro [design communication and thinking]
 * Various web-based collaborative coding tools [browser sandboxes]
