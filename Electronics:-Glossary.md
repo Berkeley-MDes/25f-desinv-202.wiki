@@ -1,8 +1,24 @@
+# [Arduino Elegoo R3](https://www.amazon.com/ELEGOO-Board-ATmega328P-ATMEGA16U2-Compliant/dp/B01EWOE0UU/)
+
+<img src="https://m.media-amazon.com/images/I/71cvvGHcMwL._SL1500_.jpg" width="200" />
+
+This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. Click [here](https://epow0.org/~amki/car_kit/Datasheet/ELEGOO%20UNO%20R3%20Board.pdf) to learn more from the Elegoo datasheet.
+
+---
+
+# [ESP32 feather v2](https://www.adafruit.com/product/5400)
+
+<img src="https://cdn-shop.adafruit.com/970x728/5900-00.jpg"  width="200" />
+
+This ESP32 feather v2 will be your intermediate microcontroller for the course. Click [here](https://learn.adafruit.com/adafruit-esp32-feather-v2) to learn more from Adafruit's main page.
+
+---
+
 # [Photon 2 Microcontroller](https://store.particle.io/collections/all-products/products/photon-2)
 
 <img src="https://core-electronics.com.au/media/catalog/product/cache/d5cf359726a1656c2b36f3682d3bbc67/p/a/particle-photon-2.jpg"  width="200" />
 
-This Particle Photon 2 will be your primary [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. Click [here](https://docs.particle.io/reference/datasheets/wi-fi/photon-2-datasheet/) to learn more from the Photon 2 datasheet.
+The Particle Photon 2 is not in your kit, but we have many of them available. You can think of this microcontroller as an extension or supplementary device that supports a more robust web-based infrastructure.  Click [here](https://docs.particle.io/reference/datasheets/wi-fi/photon-2-datasheet/) to learn more from the Photon 2 datasheet, and look [here](https://www.particle.io/compare/particle-vs-arduino/) for information on comparing the device to an Arduino.
 
 ---
 
