@@ -18,7 +18,7 @@ This ESP32 feather v2 will be your intermediate microcontroller for the course. 
 
 <img src="https://core-electronics.com.au/media/catalog/product/cache/d5cf359726a1656c2b36f3682d3bbc67/p/a/particle-photon-2.jpg"  width="200" />
 
-The Particle Photon 2 is not in your kit, but we have many of them available. You can think of this microcontroller as an extension or supplementary device that supports a more robust web-based infrastructure.  Click [here](https://docs.particle.io/reference/datasheets/wi-fi/photon-2-datasheet/) to learn more from the Photon 2 datasheet, and look [here](https://www.particle.io/compare/particle-vs-arduino/) for information on comparing the device to an Arduino.
+The Particle Photon 2 is not in your kit, but we have many of them available. You can think of this microcontroller as an extension or supplementary device that supports a more robust web-based infrastructure.  Click [here](https://docs.particle.io/reference/datasheets/wi-fi/photon-2-datasheet/) to learn more from the Photon 2 datasheet, and look [here](https://www.particle.io/compare/particle-vs-arduino/) for information on comparing the device to an Arduino.  Note that we will not explicity cover this device in the directed section.
 
 ---
 
