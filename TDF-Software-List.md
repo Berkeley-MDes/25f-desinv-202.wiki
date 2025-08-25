@@ -13,6 +13,6 @@
 * [Figma](https://www.figma.com/): A creative collaboration space for design communication and thinking.  Free to students - sign up using your Berkeley email [here](https://www.figma.com/education/).
 * Mural [design communication and thinking]
 * Miro [design communication and thinking]
-* Various web-based collaborative coding tools [browser sandboxes]
+* Various web-based collaborative coding tools (browser [sandboxes](https://en.wikipedia.org/wiki/Sandbox_(software_development)))
 * OpenAI API, Semantic Kernel, other APIs
 * Faust, Tone.js [Digital Signal Processing / Synthesis]
