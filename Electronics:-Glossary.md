@@ -1,3 +1,7 @@
+# Electronics glossary note
+
+For each section below, click on the blue hyperlink title to visit a page with more information.  
+
 # Microcontrollers
 
 ## [Arduino Elegoo R3](https://www.amazon.com/ELEGOO-Board-ATmega328P-ATMEGA16U2-Compliant/dp/B01EWOE0UU/)
