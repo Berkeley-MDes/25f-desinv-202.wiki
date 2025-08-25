@@ -24,7 +24,7 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 
 ---
 
-## Input Components & Sensors
+# Input Components & Sensors
 
 ### [Photo Resistor - Cadmium Sulfide Cell](https://www.adafruit.com/product/161)
 
@@ -106,7 +106,7 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 
 ---
 
-## Output Components
+# Output Components
 
 ### [Neopixel strip](https://www.adafruit.com/product/1426)
 
@@ -158,7 +158,7 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 
 ---
 
-## Supplementary Components
+# Supplementary Components
 
 ### Resistors
 
@@ -170,7 +170,7 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 
 ---
 
-## Accessories, Wiring & Cables
+# Accessories, Wiring & Cables
 
 ### [Breadboard](https://www.adafruit.com/product/64)
 <img src="https://cdn-shop.adafruit.com/970x728/64-06.jpg" width="200" />
@@ -212,7 +212,7 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 
 ---
 
-## Power (Battery, Charging, Management)
+# Power (Battery, Charging, Management)
 
 ### [Lithium Ion (LiPo) Battery - 3.7V 2000mAh](ttps://www.adafruit.com/product/2011)
 
@@ -348,7 +348,8 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 
 <img src="https://a.pololu-files.com/picture/0J4597.600x480.jpg?0761d0776e6321d47d359794ba1bff07" width="200" />
 
-***
+---
+
 # Input (Sensors, etc.)
 
 ### [Force Sense Resistor (FSR) - 588-FSR07CE Mouser](https://www.mouser.com/ProductDetail/Ohmite/FSR07CE?qs=0lSvoLzn4L%2FmJvJPZp0oIg%3D%3D)
@@ -361,11 +362,11 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 <img src="https://cdn-shop.adafruit.com/970x728/4007-00.jpg" width="200" />
 
 * 3-5V Ultrasonic Distance Sensor - HC-SR04 compatible - RCWL-1601
-
 * Detects distance!
 
-*** 
-# Output / Actuators
+---
+ 
+# Output / Actuators & Output Components
 
 ### [8-Channel PWM or Servo FeatherWing](https://www.adafruit.com/product/2928)
 <img src="https://cdn-shop.adafruit.com/970x728/2928-15.jpg" width="200" />
@@ -386,7 +387,6 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 * Light up rainbow pixel display! Wow!
 * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
 
-
 ### [Relay Board](https://www.adafruit.com/product/3191)
 <img src="https://cdn-shop.adafruit.com/970x728/3191-04.jpg" width="200" />
 
@@ -394,7 +394,7 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 * Gives you the power to turn on / off lamps, fans, solenoids, and other small appliances that run on up to 250VAC or DC power using any Feather board.
 * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
 
-***
+---
 
 # Class Supplies
 
