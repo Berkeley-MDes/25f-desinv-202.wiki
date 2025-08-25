@@ -1,6 +1,6 @@
 # Glossary note
 
-_For each section below, click on the blue hyperlink title to visit a page with more information.  _
+_For each section below, click on the blue hyperlink title to visit a page with more information._
 
 # Microcontrollers
 
