@@ -14,5 +14,5 @@
 * Mural [design communication and thinking]
 * Miro [design communication and thinking]
 * Various web-based collaborative coding tools [browser sandboxes]
-* OpenAI API, Semantic Kernel, other APIs [emergent tech]
+* OpenAI API, Semantic Kernel, other APIs
 * Faust, Tone.js [Digital Signal Processing / Synthesis]
