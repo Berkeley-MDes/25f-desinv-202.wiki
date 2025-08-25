@@ -381,7 +381,8 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 
 <img src="https://m.media-amazon.com/images/I/812KFZH-2-L.jpg" width="200" />
 
-* Small motor that can sweep 
+* Small motor that can be set 0º-180º
+* change speed by which position switches
 
 ### [Dotstar FeatherWing - Adafruit 3449](https://www.adafruit.com/product/3449)
 
