@@ -239,8 +239,6 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 * turn your LiPo Battery on and off!
 * very nice switch action!
 
-<!--
-
 ***
 # Misc. Add-Ons
 
@@ -307,8 +305,6 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 
 ***
 
-
-<!--
 ### [USB 5V Battery Bank](https://www.amazon.com/Miady-Portable-Charger-5000mAh-Lightweight/dp/B08GLYSTLZ/ref=sr_1_3?crid=2KMYJFGW4VI5R&keywords=5v+battery+bank&qid=1690766952&sprefix=5v+battery+bank%2Caps%2C296&sr=8-3)
 * 3x 5000mAh 5V power bank
 
@@ -327,7 +323,6 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 
 <img src="https://cdn-shop.adafruit.com/970x728/1131-00.jpg" width="200" />
 
-<!--
 ### [6V 2W Solar Panel - ETFE - Voltaic P126](https://www.digikey.com/en/products/detail/adafruit-industries-llc/5366/15998627)
 * Solar panel for use with battery charger.
 
@@ -357,7 +352,6 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 
 ***
 # Input (Sensors, etc.)
-
 
 ### [Force Sense Resistor (FSR) - 588-FSR07CE Mouser](https://www.mouser.com/ProductDetail/Ohmite/FSR07CE?qs=0lSvoLzn4L%2FmJvJPZp0oIg%3D%3D)
 <img src="https://media.distrelec.com/Web/WebShopImages/landscape_large/4-/01/Arcol-FSR03CE-30140394-01.jpg" width="200" />
@@ -406,7 +400,6 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 
 # Class Supplies
 
-
 ### [Jumper Wires](https://www.mouser.com/ProductDetail/Adafruit/1957?qs=sGAEpiMZZMtyU1cDF2RqUKfg8pKi7bzllObnBe)
 <img src="https://m.media-amazon.com/images/I/71CBFij06mL.__AC_SX300_SY300_QL70_FMwebp_.jpg" width="200" />
 
@@ -419,6 +412,3 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 * A microcontroller with Cellular [LTE] connectivity to the Particle Platform. De-tethers microcontroller from Wi-Fi limitation.
 * Boron is Particle's flagship IoT Development Board for cellular-connected products. It runs on the Particle IoT Platform-as-a-Service — included for free for your first 100 devices — and includes a free global embedded SIM card and data plan.
 * TLDR: connect your microcontroller to the internet using cellular instead of wi-fi! cool! 
-
-
--->
