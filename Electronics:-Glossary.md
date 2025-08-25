@@ -12,6 +12,8 @@ This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.e
 
 This ESP32 feather v2 will be your intermediate microcontroller for the course. Click [here](https://learn.adafruit.com/adafruit-esp32-feather-v2) to learn more from Adafruit's main page.
 
+* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
+
 ---
 
 # [Photon 2 Microcontroller](https://store.particle.io/collections/all-products/products/photon-2)
@@ -19,6 +21,8 @@ This ESP32 feather v2 will be your intermediate microcontroller for the course. 
 <img src="https://core-electronics.com.au/media/catalog/product/cache/d5cf359726a1656c2b36f3682d3bbc67/p/a/particle-photon-2.jpg"  width="200" />
 
 The Particle Photon 2 is not in your kit, but we have many of them available. You can think of this microcontroller as an extension or supplementary device that supports a more robust web-based infrastructure.  Click [here](https://docs.particle.io/reference/datasheets/wi-fi/photon-2-datasheet/) to learn more from the Photon 2 datasheet, and look [here](https://www.particle.io/compare/particle-vs-arduino/) for information on comparing the device to an Arduino.  Note that we will not explicity cover this device in the directed section.
+
+* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
 
 ---
 
@@ -46,23 +50,6 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 * trim pot, perfect for breadboarding and prototyping
 * Body size: 0.375" x 0.375" x 0.19" (9.5mm x 9.5mm x 4.9mm)
 * Rotation: 270 degrees
-
-### [FSR (Force Sensitive Resistor) - High Force Sensitive](https://www.adafruit.com/product/5475)
-
-<img src="https://cdn-shop.adafruit.com/970x728/5475-00.jpg" width="200" />
-
-* Detects pressure 
-* Is not particularly accurate so requires calibration in code, and is variable from component to component
-* Do **not** solder directly to leads
-* Do **not** use as a scale
-
-### [Loudness Sensor](https://www.amazon.com/DAOKI-Sensitivity-Microphone-Detection-Arduino/dp/B00XT0PH10)
-
-<img src="https://m.media-amazon.com/images/I/61vt71Fju5L._SL1024_.jpg" width="200" />
-
-* Detect ambient sound intensity (loudness)
-* Threshold detection
-* 5v required
 
 ### [PIR (Pyroelectric Infrared) Motion Detector](https://www.amazon.com/gp/product/B07XF62F9J)
 
@@ -111,9 +98,25 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 * ranging accuracy can reach up to 3mm
 * 4 pins: HC-SR04: VCC (Power), Trig (Trigger), Echo (Receive), and GND (Ground)
 
+### [Electret Microphone with adjustable gain](https://www.adafruit.com/product/1063)
+
+<img src="https://cdn-shop.adafruit.com/970x728/1063-06.jpg" width="200" />
+
+* sense sound in the environment
+* built-in amplifier
+* gain can be set from 25x to 125x
+
 ---
 
 ## Output Components
+
+### [Neopixel strip](https://www.adafruit.com/product/1426)
+
+<img src="https://cdn-shop.adafruit.com/970x728/1426-05.jpg" width="200" />
+
+* strip of smart RGB LEDs
+* each LED is individually addressable
+* learn more on how to program [here](https://learn.adafruit.com/adafruit-neopixel-uberguide)
 
 ### [Monochrome 1.3" 128x64 OLED Graphic Display - STEMMA QT / Qwiic](https://www.adafruit.com/product/938)
 
@@ -240,6 +243,12 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 
 ***
 # Misc. Add-Ons
+
+### [Solenoid Driver](https://www.amazon.com/dp/B07GLNCRR4)
+
+<img src="https://m.media-amazon.com/images/I/51uz6ic1S0L._AC_SL1001_.jpg" width="200" />
+
+* Utility board to assist in driving 5V solenoids
 
 ### [Qwiic/Stemma Easy Connect Shield](https://www.adafruit.com/product/4515)
 <img src="https://cdn-shop.adafruit.com/970x728/4515-06.jpg" width="200" />
@@ -371,19 +380,11 @@ The Particle Photon 2 is not in your kit, but we have many of them available. Yo
 
 * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
 
-### [Continuous Rotation Micro-Servo](https://www.adafruit.com/product/2442)
+### [MG90s Miuzei Servo](https://www.amazon.com/Miuzei-MG90S-Servo-Helicopter-Arduino/dp/B0BWJ26PX2/?th=1)
 
-<img src="https://cdn-shop.adafruit.com/970x728/2442-01.jpg" width="200" />
+<img src="https://m.media-amazon.com/images/I/812KFZH-2-L.jpg" width="200" />
 
-
-* Continuous Rotation Micro Servo = smol motor that can spin all the way around!!
-
-<!--### [Micro Servo - 180 - High Torque](https://www.adafruit.com/product/2307)
-
-<img src="https://cdn-shop.adafruit.com/970x728/2307-00.jpg" width="200" />
-
-
-* 180 Micro Servo = smol motor that can sweep 90 degrees in either direction (but not all the way around!)
+* Small motor that can sweep 
 
 ### [Dotstar FeatherWing - Adafruit 3449](https://www.adafruit.com/product/3449)
 
