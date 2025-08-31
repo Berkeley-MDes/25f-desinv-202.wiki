@@ -112,12 +112,7 @@ This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.e
 * Stemma/QT compatible
 * 3.3v or 5v
 
-### MG90s Miuzei Servo [[link](https://www.amazon.com/Miuzei-MG90S-Servo-Helicopter-Arduino/dp/B0BWJ26PX2/?th=1)]
-
-<img src="https://m.media-amazon.com/images/I/812KFZH-2-L.jpg" width="200" />
-
-* Small motor that can be set 0º-180º
-* change speed by which position switches
+# Sound Sensing 
 
 ### Electret Microphone with adjustable gain [[link](https://www.adafruit.com/product/1063)]
 
@@ -127,6 +122,8 @@ This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.e
 * built-in amplifier
 * gain can be set from 25x to 125x
 
+# Display 
+
 ### Neopixel strip [[link](https://www.adafruit.com/product/1426)]
 
 <img src="https://cdn-shop.adafruit.com/970x728/1426-05.jpg" width="200" />
@@ -134,6 +131,22 @@ This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.e
 * strip of smart RGB LEDs
 * each LED is individually addressable
 * learn more on how to program [here](https://learn.adafruit.com/adafruit-neopixel-uberguide)
+
+# Mechanical Output 
+
+### Qwiic haptic driver + motor [[link](https://www.sparkfun.com/sparkfun-qwiic-haptic-driver-da7280.html)]
+
+<img src="https://www.sparkfun.com/media/catalog/product/cache/a793f13fd3d678cea13d28206895ba0c/1/7/17590-SparkFun_Qwiic_Haptic_Driver_-_DA7280-01.jpg" width="200" />
+
+* 2x Qwiic Connection Ports
+* 1x Built-in LRA Vibration Motor
+
+### MG90s Miuzei Servo [[link](https://www.amazon.com/Miuzei-MG90S-Servo-Helicopter-Arduino/dp/B0BWJ26PX2/?th=1)]
+
+<img src="https://m.media-amazon.com/images/I/812KFZH-2-L.jpg" width="200" />
+
+* Small motor that can be set 0º-180º
+* change speed by which position switches
 
 ### 5v solenoid [[link](https://www.amazon.com/Solenoid-Electromagnet-0-5A-0-83A-Actuator-Electric/dp/B0BMVCWQWX/)]
 
@@ -150,6 +163,15 @@ This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.e
 
 * Utility board to assist in driving 5V solenoids
 
+### Gear Motor [[link](https://www.solarbotics.com/product/gm3)]
+
+<img src="https://www.solarbotics.com/wp-content/uploads/gm3-front-img_3126-2.jpg" width="200" />
+ 
+* 224:1 90 Degree Shaft
+* very comparable to a hobby servo for power
+* Built-in safety ratchet clutch set for 60 in*oz torque (easily modified for full "locked-up" operation)
+* Built-in mounting holes
+
 ### L298 H-Bridge module [[link](https://www.amazon.com/HiLetgo-Controller-Stepper-H-Bridge-Mega2560/dp/B07BK1QL5T/)]
 
 <img src="https://m.media-amazon.com/images/I/61GlUbv0PeL._AC_SL1000_.jpg" width="200" />
@@ -160,22 +182,6 @@ This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.e
 * to avoid damage the voltage stabilizing chip, please use an external 5V logic supply when using more than 12V driving voltage
 * large capacity filter capacitance
 * after-flow protection diode, more stable and reliable
-
-### Gear Motor [[link](https://www.solarbotics.com/product/gm3)]
-
-<img src="https://www.solarbotics.com/wp-content/uploads/gm3-front-img_3126-2.jpg" width="200" />
- 
-* 224:1 90 Degree Shaft
-* very comparable to a hobby servo for power
-* Built-in safety ratchet clutch set for 60 in*oz torque (easily modified for full "locked-up" operation)
-* Built-in mounting holes
-
-### Qwiic haptic driver + motor [[link](https://www.sparkfun.com/sparkfun-qwiic-haptic-driver-da7280.html)]
-
-<img src="https://www.sparkfun.com/media/catalog/product/cache/a793f13fd3d678cea13d28206895ba0c/1/7/17590-SparkFun_Qwiic_Haptic_Driver_-_DA7280-01.jpg" width="200" />
-
-* 2x Qwiic Connection Ports
-* 1x Built-in LRA Vibration Motor
 
 ---
 
