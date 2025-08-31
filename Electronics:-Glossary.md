@@ -179,6 +179,18 @@ This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.e
 
 ---
 
+# Intermediate Microcontroller
+
+## ESP32 feather v2 [[link](https://www.adafruit.com/product/5400)]
+
+<img src="https://cdn-shop.adafruit.com/970x728/5900-00.jpg"  width="200" />
+
+This ESP32 feather v2 will be your intermediate microcontroller for the course. Click [here](https://learn.adafruit.com/adafruit-esp32-feather-v2) to learn more from Adafruit's main page.
+
+* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
+
+---
+
 # Robust Prototyping
 
 ### Protoboard (fits Arduino UNO R3) [[link](https://www.amazon.com/Electronics-Salon-Prototype-Arduino-Shield-CZH-LABS/dp/B01J1KM3RM/)]
@@ -189,18 +201,6 @@ This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.e
 * PCB Dimension: 68.58mm x 53.34mm / 2.7" x 2.1"
 * PCB Thickness: 1.6mm
 * high quality FR-4 glass fiber PCB.
-
----
-
-# Intermediate Microcontroller
-
-## ESP32 feather v2 [[link](https://www.adafruit.com/product/5400)]
-
-<img src="https://cdn-shop.adafruit.com/970x728/5900-00.jpg"  width="200" />
-
-This ESP32 feather v2 will be your intermediate microcontroller for the course. Click [here](https://learn.adafruit.com/adafruit-esp32-feather-v2) to learn more from Adafruit's main page.
-
-* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
 
 ---
 
