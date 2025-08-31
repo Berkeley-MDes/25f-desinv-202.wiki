@@ -17,3 +17,5 @@
 * OpenAI API, Semantic Kernel, other APIs
 * [Faust](https://faustide.grame.fr/)
 * [Tone.js](https://tonejs.github.io/) [Digital Signal Processing / Synthesis]
+* [TouchDesigner](https://derivative.ca/) [Visual, DataFlow-based programming environment]
+* [Max](https://cycling74.com/products/max) [the "do everything" toolkit for media programming and rapid prototyping]
