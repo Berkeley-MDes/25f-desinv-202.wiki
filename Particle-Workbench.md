@@ -108,3 +108,21 @@ _Use this option if you are creating a new project from scratch!_
 - `particle flash --local` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#flashing-a-pre-compiled-binary-over-usb)
 - `particle login` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-login)
 
+---
+
+### General Particle Resources
+
+- [Photon 2 Datasheet](https://docs.particle.io/reference/datasheets/wi-fi/photon-2-datasheet/)
+- [Platform as a service](https://www.particle.io/platform/particle-iot-platform-as-a-service/)
+- [Device OS (Photon2 OS) getting started](https://www.particle.io/platform/device-os/)
+- [Device OS API](https://docs.particle.io/reference/device-os/firmware/)
+- [Cloud API](https://docs.particle.io/reference/cloud-apis/api/)
+- [Command Line Interface](https://docs.particle.io/reference/developer-tools/cli/)
+- [Particle.io shop](https://store.particle.io/collections/all)
+
+---
+
+### Visual Studio Code
+
+- [Utilizing Intellisense](https://code.visualstudio.com/docs/editor/intellisense)
+- [User-defined Snippets](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
