@@ -2,10 +2,6 @@
 
 _For each section below, click on the blue hyperlink title to visit a page with more information._
 
-# Glossary note
-
-_For each section below, click on the blue hyperlink title to visit a page with more information._
-
 # basic microcontroller sub-kit
 
 ## Arduino Elegoo R3 [[link](https://www.amazon.com/ELEGOO-Board-ATmega328P-ATMEGA16U2-Compliant/dp/B01EWOE0UU/)]
