@@ -11,8 +11,9 @@
 
 * VSCode [(Visual Studio Code)](https://code.visualstudio.com)
 * [Figma](https://www.figma.com/): A creative collaboration space for design communication and thinking.  Free to students - sign up using your Berkeley email [here](https://www.figma.com/education/).
-* Mural [design communication and thinking](https://www.mural.co/)
-* Miro [design communication and thinking](https://miro.com)
+* [Mural](https://www.mural.co/) [design communication and thinking]
+* [Miro](https://miro.com) [design communication and thinking]
 * Various web-based collaborative coding tools (browser [sandboxes](https://en.wikipedia.org/wiki/Sandbox_(software_development)))
 * OpenAI API, Semantic Kernel, other APIs
-* Faust, Tone.js [Digital Signal Processing / Synthesis]
+* [Faust](https://faustide.grame.fr/)
+* [Tone.js](https://tonejs.github.io/) [Digital Signal Processing / Synthesis]
