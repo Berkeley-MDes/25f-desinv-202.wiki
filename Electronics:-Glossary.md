@@ -1,10 +1,16 @@
 # basic microcontroller sub-kit
 
-## [Arduino Elegoo R3](https://www.amazon.com/ELEGOO-Board-ATmega328P-ATMEGA16U2-Compliant/dp/B01EWOE0UU/)
+## [Elegoo -Arduino- Uno R3](https://www.amazon.com/ELEGOO-Board-ATmega328P-ATMEGA16U2-Compliant/dp/B01EWOE0UU/)
 
 <img src="https://m.media-amazon.com/images/I/71cvvGHcMwL._SL1500_.jpg" width="200" />
 
-This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. Click [here](https://epow0.org/~amki/car_kit/Datasheet/ELEGOO%20UNO%20R3%20Board.pdf) to learn more from the Elegoo datasheet.
+This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. 
+
+Read about Arduino here: https://www.arduino.cc/en/Guide/Introduction 
+
+Additionally: Lady Ada's[tour](https://learn.adafruit.com/ladyadas-learn-arduino-lesson-number-0?view=all#take-a-tour) of Arduino architecture is particularly useful for understanding Arduino.
+
+[Elegoo datasheet](https://epow0.org/~amki/car_kit/Datasheet/ELEGOO%20UNO%20R3%20Board.pdf)
 
 ### [Breadboard](https://www.adafruit.com/product/64)
 <img src="https://cdn-shop.adafruit.com/970x728/64-06.jpg" width="200" />
@@ -54,6 +60,7 @@ This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.e
 * RGB LEDs have 3 LEDs in one physical package
 * Make your circuit pop with illumination!
 * Relay status of an ecosystem
+
 [RGB LED tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#rgb-led---3-in-1-gets-us-almost-all-the-colors-we-can-imagine)
 
 
