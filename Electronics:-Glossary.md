@@ -18,7 +18,7 @@ This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.e
 * Use these to make electronic connections without having to solder! 
 * connect sensors and actuators to your microcontroller!
 
-### Standard LEDs (5 colors) (https://www.amazon.com/DiCUNO-450pcs-Colors-Emitting-Assorted/dp/B073QMYKDM)
+### [Standard LEDs (5 colors)](https://www.amazon.com/DiCUNO-450pcs-Colors-Emitting-Assorted/dp/B073QMYKDM)
 
 <img src="https://m.media-amazon.com/images/I/61PZeOHx63L._AC_SL1500_.jpg" width="200" />
 
