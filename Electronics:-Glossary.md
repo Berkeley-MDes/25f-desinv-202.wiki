@@ -6,11 +6,13 @@
 
 This Elegoo *Arduino* Uno R3 will be your introductory [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. 
 
+[Elegoo Uno R3 datasheet](https://epow0.org/~amki/car_kit/Datasheet/ELEGOO%20UNO%20R3%20Board.pdf)
+
 Read about Arduino here: https://www.arduino.cc/en/Guide/Introduction 
 
-Additionally: Lady Ada's[tour](https://learn.adafruit.com/ladyadas-learn-arduino-lesson-number-0?view=all#take-a-tour) of Arduino architecture is particularly useful for understanding this microcontroller. 
+Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduino-lesson-number-0?view=all#take-a-tour) of Arduino architecture is particularly useful for understanding this microcontroller. 
 
-[Elegoo datasheet](https://epow0.org/~amki/car_kit/Datasheet/ELEGOO%20UNO%20R3%20Board.pdf)
+
 
 ### [Breadboard](https://www.adafruit.com/product/64)
 <img src="https://cdn-shop.adafruit.com/970x728/64-06.jpg" width="200" />
@@ -26,12 +28,15 @@ Additionally: Lady Ada's[tour](https://learn.adafruit.com/ladyadas-learn-arduino
 * connect sensors and actuators to your microcontroller!
 
 
-### [Standard LEDs (5 colors)](https://www.amazon.com/DiCUNO-450pcs-Colors-Emitting-Assorted/dp/B073QMYKDM)
+### ['Standard' 5mm LEDs (5 colors)](https://www.amazon.com/DiCUNO-450pcs-Colors-Emitting-Assorted/dp/B073QMYKDM)
 
 <img src="https://m.media-amazon.com/images/I/61PZeOHx63L._AC_SL1500_.jpg" width="200" />
 
 * Make your circuit pop with illumination!
 * Relay status of an ecosystem
+
+[LED tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#lets-add-an-led-of-our-own)
+
 
 ### [LDR (light dependent resistor)](https://www.adafruit.com/product/161)
 
@@ -39,6 +44,8 @@ Additionally: Lady Ada's[tour](https://learn.adafruit.com/ladyadas-learn-arduino
 
 * aka Photo Cell, Photoresistor, Cadmium Sulfide Cell
 * LDRs are little light sensors. As the squiggly face is exposed to light, the internal resistance changes. 
+
+[LDR tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#how-to-use-a-sensor-analogread)
 
 ### [Trim Potentiometer](https://www.adafruit.com/product/356)
 
@@ -54,6 +61,7 @@ Additionally: Lady Ada's[tour](https://learn.adafruit.com/ladyadas-learn-arduino
 
 * Use these for input to your system
 * Press a button to make your project do stuff!
+
 
 ### RGB LED (Common Cathode) [[link](https://www.amazon.com/gp/product/B077XGF3YR)]
 
