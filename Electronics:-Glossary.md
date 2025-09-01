@@ -1,19 +1,20 @@
 # basic microcontroller sub-kit
 
-## [Elegoo -Arduino- Uno R3](https://www.amazon.com/ELEGOO-Board-ATmega328P-ATMEGA16U2-Compliant/dp/B01EWOE0UU/)
+## [Elegoo *Arduino* Uno R3](https://www.amazon.com/ELEGOO-Board-ATmega328P-ATMEGA16U2-Compliant/dp/B01EWOE0UU/)
 
 <img src="https://m.media-amazon.com/images/I/71cvvGHcMwL._SL1500_.jpg" width="200" />
 
-This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. 
+This Elegoo *Arduino* Uno R3 will be your introductory [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. 
 
 Read about Arduino here: https://www.arduino.cc/en/Guide/Introduction 
 
-Additionally: Lady Ada's[tour](https://learn.adafruit.com/ladyadas-learn-arduino-lesson-number-0?view=all#take-a-tour) of Arduino architecture is particularly useful for understanding Arduino.
+Additionally: Lady Ada's[tour](https://learn.adafruit.com/ladyadas-learn-arduino-lesson-number-0?view=all#take-a-tour) of Arduino architecture is particularly useful for understanding this microcontroller. 
 
 [Elegoo datasheet](https://epow0.org/~amki/car_kit/Datasheet/ELEGOO%20UNO%20R3%20Board.pdf)
 
 ### [Breadboard](https://www.adafruit.com/product/64)
 <img src="https://cdn-shop.adafruit.com/970x728/64-06.jpg" width="200" />
+
 
 * Breadboards allow us to quickly make a bunch of electronic connections with jumper wires (aka a circuit!).
 
@@ -23,6 +24,7 @@ Additionally: Lady Ada's[tour](https://learn.adafruit.com/ladyadas-learn-arduino
 
 * Use these to make electronic connections without having to solder! 
 * connect sensors and actuators to your microcontroller!
+
 
 ### [Standard LEDs (5 colors)](https://www.amazon.com/DiCUNO-450pcs-Colors-Emitting-Assorted/dp/B073QMYKDM)
 
