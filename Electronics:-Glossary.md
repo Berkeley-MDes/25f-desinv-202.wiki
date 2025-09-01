@@ -1,6 +1,6 @@
 # basic microcontroller sub-kit
 
-## [Arduino Elegoo R3] (https://www.amazon.com/ELEGOO-Board-ATmega328P-ATMEGA16U2-Compliant/dp/B01EWOE0UU/)
+## [Arduino Elegoo R3](https://www.amazon.com/ELEGOO-Board-ATmega328P-ATMEGA16U2-Compliant/dp/B01EWOE0UU/)
 
 <img src="https://m.media-amazon.com/images/I/71cvvGHcMwL._SL1500_.jpg" width="200" />
 
