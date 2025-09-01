@@ -17,8 +17,9 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 ### [Breadboard](https://www.adafruit.com/product/64)
 <img src="https://cdn-shop.adafruit.com/970x728/64-06.jpg" width="200" />
 
-
 * Breadboards allow us to quickly make a bunch of electronic connections with jumper wires (aka a circuit!).
+*[Breadboard tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#using-a-solderless-breadboard-to-connect-arduino-to-other-things-leds-motors-speakers-sensors-etc)
+
 
 ### [Jumper Wires](https://www.amazon.com/HiLetgo-195pcs-Electronic-Breadboard-Universal/dp/B00M2GH5HG)
 
@@ -26,6 +27,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 
 * Use these to make electronic connections without having to solder! 
 * connect sensors and actuators to your microcontroller!
+* [jumper wire tutorial](https://diotlabs.daraghbyrne.me/docs/a-simple-internet-appliance/jumpers/)
 
 
 ### ['Standard' 5mm LEDs (5 colors)](https://www.amazon.com/DiCUNO-450pcs-Colors-Emitting-Assorted/dp/B073QMYKDM)
