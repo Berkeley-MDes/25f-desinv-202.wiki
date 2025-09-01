@@ -1,25 +1,24 @@
 # basic microcontroller sub-kit
 
-## Arduino Elegoo R3 [[link](https://www.amazon.com/ELEGOO-Board-ATmega328P-ATMEGA16U2-Compliant/dp/B01EWOE0UU/)]
+## [Arduino Elegoo R3] (https://www.amazon.com/ELEGOO-Board-ATmega328P-ATMEGA16U2-Compliant/dp/B01EWOE0UU/)
 
 <img src="https://m.media-amazon.com/images/I/71cvvGHcMwL._SL1500_.jpg" width="200" />
 
 This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. Click [here](https://epow0.org/~amki/car_kit/Datasheet/ELEGOO%20UNO%20R3%20Board.pdf) to learn more from the Elegoo datasheet.
 
-### Breadboard [[link](https://www.adafruit.com/product/64)]
+### [Breadboard](https://www.adafruit.com/product/64)
 <img src="https://cdn-shop.adafruit.com/970x728/64-06.jpg" width="200" />
 
 * Breadboards allow us to quickly make a bunch of electronic connections with jumper wires (aka a circuit!).
 
-### Breadboard Leads [[link](https://www.amazon.com/HiLetgo-195pcs-Electronic-Breadboard-Universal/dp/B00M2GH5HG)]
+### [Jumper Wires](https://www.amazon.com/HiLetgo-195pcs-Electronic-Breadboard-Universal/dp/B00M2GH5HG)
 
 <img src="https://m.media-amazon.com/images/I/71Y1KBuDepL._AC_SL1466_.jpg" width="200" />
 
-* Use these to connect components to your microcontroller!
-* Easily removable and do not require you to solder, so very useful in prototyping
-* Get from point A to B with style and finesse 
+* Use these to make electronic connections without having to solder! 
+* connect sensors and actuators to your microcontroller!
 
-### Standard LEDs (5 colors) [[link](https://www.amazon.com/DiCUNO-450pcs-Colors-Emitting-Assorted/dp/B073QMYKDM)]
+### Standard LEDs (5 colors) (https://www.amazon.com/DiCUNO-450pcs-Colors-Emitting-Assorted/dp/B073QMYKDM)
 
 <img src="https://m.media-amazon.com/images/I/61PZeOHx63L._AC_SL1500_.jpg" width="200" />
 
@@ -27,7 +26,7 @@ This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.e
 * Make your circuit pop with blinky, glowy illumination!
 * Relay status of an ecosystem
 
-### Photo Resistor - Cadmium Sulfide Cell [[link](https://www.adafruit.com/product/161)]
+### [Photo Resistor aka LDR (light dependent resistor)](https://www.adafruit.com/product/161)
 
 <img src="https://cdn-shop.adafruit.com/970x728/161-00.jpg" width="200" />
 
