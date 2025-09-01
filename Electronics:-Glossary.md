@@ -34,8 +34,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 
 * Make your circuit pop with illumination!
 * Relay status of an ecosystem
-
-[LED tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#lets-add-an-led-of-our-own)
+* [LED tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#lets-add-an-led-of-our-own)
 
 
 ### [LDR (light dependent resistor)](https://www.adafruit.com/product/161)
@@ -44,8 +43,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 
 * aka Photo Cell, Photoresistor, Cadmium Sulfide Cell
 * LDRs are little light sensors. As the squiggly face is exposed to light, the internal resistance changes. 
-
-[LDR tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#how-to-use-a-sensor-analogread)
+* [LDR tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#how-to-use-a-sensor-analogread)
 
 ### [Trim Potentiometer](https://www.adafruit.com/product/356)
 
@@ -53,6 +51,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 
 * potentiometer = variable resistor
 * use this to allow for variable control
+* [potentiometer tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#potentiometer)
 
 
 ### [Switches (aka buttons)](https://www.amazon.com/Cylewet-6%C3%976%C3%978mm-Momentary-Tactile-Breadboard/dp/B07QH9WV12)
