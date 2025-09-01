@@ -22,40 +22,40 @@ This Arduino Elegoo R3 will be your introductory [microcontroller](https://www.e
 
 <img src="https://m.media-amazon.com/images/I/61PZeOHx63L._AC_SL1500_.jpg" width="200" />
 
-* 5 colors: Red, Green, Blue, Yellow, White
-* Make your circuit pop with blinky, glowy illumination!
+* Make your circuit pop with illumination!
 * Relay status of an ecosystem
 
-### [Photo Resistor aka LDR (light dependent resistor)](https://www.adafruit.com/product/161)
+### [LDR (light dependent resistor)](https://www.adafruit.com/product/161)
 
 <img src="https://cdn-shop.adafruit.com/970x728/161-00.jpg" width="200" />
 
-* Photo Cell CdS Photoresistor
-* CdS cells are little light sensors. As the squiggly face is exposed to more light, the resistance goes down. When it's light, the resistance is about ~1KΩ, when dark it goes up to ~10KΩ.
+* aka Photo Cell, Photoresistor, Cadmium Sulfide Cell
+* LDRs are little light sensors. As the squiggly face is exposed to light, the internal resistance changes. 
 
-### Trim Potentiometer [[link](https://www.adafruit.com/product/356)]
+### [Trim Potentiometer](https://www.adafruit.com/product/356)
 
 <img src="https://cdn-shop.adafruit.com/970x728/356-03.jpg" width="200" />
 
-* trim pot, perfect for breadboarding and prototyping
-* Body size: 0.375" x 0.375" x 0.19" (9.5mm x 9.5mm x 4.9mm)
-* Rotation: 270 degrees
+* potentiometer = variable resistor
+* use this to allow for variable control
 
-### Switches with Caps [[link](https://www.amazon.com/Cylewet-6%C3%976%C3%978mm-Momentary-Tactile-Breadboard/dp/B07QH9WV12)]
+
+### [Switches (aka buttons)](https://www.amazon.com/Cylewet-6%C3%976%C3%978mm-Momentary-Tactile-Breadboard/dp/B07QH9WV12)
 
 <img src="https://m.media-amazon.com/images/I/613jCh7dOLL._SL1500_.jpg" width="200" />
 
+* Use these for input to your system
 * Press a button to make your project do stuff!
-* Normally Open 
-* Color code specific functions of your circuit
 
 ### RGB LED (Common Cathode) [[link](https://www.amazon.com/gp/product/B077XGF3YR)]
 
 <img src="https://m.media-amazon.com/images/I/61MTVcF7sDL._AC_SL1300_.jpg" width="200" />
 
-* Tri-color LED for output relay
-* Make your circuit pop with blinky, glowy illumination!
+* RGB LEDs have 3 LEDs in one physical package
+* Make your circuit pop with illumination!
 * Relay status of an ecosystem
+[RGB LED tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#rgb-led---3-in-1-gets-us-almost-all-the-colors-we-can-imagine)
+
 
 ### USB-C to USB-B cable [[link](https://www.amazon.com/JXMOX-Printer-Compatible-Keyboard-Controller/dp/B0D3PP8WGL/)]
 
