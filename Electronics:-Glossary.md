@@ -108,8 +108,8 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 
 <img src="https://cdn-shop.adafruit.com/970x728/3886-05.jpg" width="200" />
 
-* Accelerometer - "can tell you which direction is down towards the Earth (by measuring gravity)"
-* Gyroscope - "can sense how fast the board is being twisted"
+* Accelerometer "can tell you which direction is down towards the Earth (by measuring gravity)"
+* Gyroscope "can sense how fast the board is being twisted"
 * 6 Degrees of Freedom
 * Stemma QT/Qwiic compatible
 * Adafruit [MPU6050 6-DoF Accelerometer and Gyro](https://learn.adafruit.com/mpu6050-6-dof-accelerometer-and-gyro) tutorial
