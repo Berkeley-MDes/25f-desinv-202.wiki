@@ -6,9 +6,8 @@
 
 This Elegoo *Arduino* Uno R3 will be your introductory [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. 
 
-[Elegoo Uno R3 datasheet](https://epow0.org/~amki/car_kit/Datasheet/ELEGOO%20UNO%20R3%20Board.pdf)
-
-Read about Arduino here: https://www.arduino.cc/en/Guide/Introduction 
+* [Elegoo Uno R3 datasheet](https://epow0.org/~amki/car_kit/Datasheet/ELEGOO%20UNO%20R3%20Board.pdf)
+* Read about Arduino here: https://www.arduino.cc/en/Guide/Introduction 
 
 Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduino-lesson-number-0?view=all#take-a-tour) of Arduino architecture is particularly useful for understanding this microcontroller. 
 
@@ -18,8 +17,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 <img src="https://cdn-shop.adafruit.com/970x728/64-06.jpg" width="200" />
 
 * Breadboards allow us to quickly make a bunch of electronic connections with jumper wires (aka a circuit!).
-
-*[Breadboard tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#using-a-solderless-breadboard-to-connect-arduino-to-other-things-leds-motors-speakers-sensors-etc)
+* [Breadboard tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#using-a-solderless-breadboard-to-connect-arduino-to-other-things-leds-motors-speakers-sensors-etc)
 
 
 ### [Jumper Wires](https://www.amazon.com/HiLetgo-195pcs-Electronic-Breadboard-Universal/dp/B00M2GH5HG)
