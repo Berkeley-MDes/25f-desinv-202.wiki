@@ -151,7 +151,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 
 # Mechanical Output 
 
-### SparkFun[Qwiic Haptic Driver + motor](https://www.sparkfun.com/sparkfun-qwiic-haptic-driver-da7280.html)
+### SparkFun [Qwiic Haptic Driver + motor](https://www.sparkfun.com/sparkfun-qwiic-haptic-driver-da7280.html)
 
 <img src="https://www.sparkfun.com/media/catalog/product/cache/a793f13fd3d678cea13d28206895ba0c/1/7/17590-SparkFun_Qwiic_Haptic_Driver_-_DA7280-01.jpg" width="200" />
 
