@@ -65,7 +65,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 * [Button/switch tutorial](https://github.com/loopstick/ArduinoTutorial/blob/master/README.md#button---lets-add-some-tactile-input)
 
 
-### RGB LED (Common Cathode) [[link](https://www.amazon.com/gp/product/B077XGF3YR)]
+### [RGB LED (Common Cathode)](https://www.amazon.com/gp/product/B077XGF3YR)
 
 <img src="https://m.media-amazon.com/images/I/61MTVcF7sDL._AC_SL1300_.jpg" width="200" />
 
@@ -75,7 +75,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 * [RGB LED tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#rgb-led---3-in-1-gets-us-almost-all-the-colors-we-can-imagine)
 
 
-### [USB-C to USB-B cable](https://www.amazon.com/JXMOX-Printer-Compatible-Keyboard-Controller/dp/B0D3PP8WGL/)]
+### [USB-C to USB-B cable](https://www.amazon.com/JXMOX-Printer-Compatible-Keyboard-Controller/dp/B0D3PP8WGL/)
 
   <img src="https://m.media-amazon.com/images/I/71J2JgPsKCL._SL1500_.jpg" width="200" />
 
@@ -93,7 +93,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 * [ultrasonic tutorial](https://github.com/loopstick/ArduinoTutorial/blob/master/README.md#ultrasonic-distance-sensor---hc-sr04)
 
 
-### [PIR (Passive Infrared) Motion Detector](https://www.amazon.com/DAOKI-Detector-HC-SR312-Pyroelectric-Automatic/dp/B07XF62F9J)]
+### [PIR (Passive Infrared) Motion Detector](https://www.amazon.com/DAOKI-Detector-HC-SR312-Pyroelectric-Automatic/dp/B07XF62F9J)
 
 <img src="https://m.media-amazon.com/images/I/51mqdfisNWL._SL1000_.jpg" width="200" />
 
@@ -115,7 +115,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 * Adafruit [MPU6050 6-DoF Accelerometer and Gyro](https://learn.adafruit.com/mpu6050-6-dof-accelerometer-and-gyro) tutorial
 
 
-### Adafruit [APDS9960: Proximity, Light, RGB, and Gesture Sensor](https://www.adafruit.com/product/3595)]
+### Adafruit [APDS9960: Proximity, Light, RGB, and Gesture Sensor](https://www.adafruit.com/product/3595)
 
 <img src="https://cdn-shop.adafruit.com/970x728/3595-06.jpg" width="200" />
 
@@ -129,7 +129,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 
 # Sound Sensing 
 
-### [Electret Microphone + Amplifier](https://www.adafruit.com/product/1063)]
+### [Electret Microphone + Amplifier](https://www.adafruit.com/product/1063)
 
 <img src="https://cdn-shop.adafruit.com/970x728/1063-06.jpg" width="200" />
 
@@ -140,7 +140,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 
 # Display 
 
-### Neopixel strip [[link](https://www.adafruit.com/product/1426)]
+### [Neopixel strip](https://www.adafruit.com/product/1426)
 
 <img src="https://cdn-shop.adafruit.com/970x728/1426-05.jpg" width="200" />
 
@@ -162,7 +162,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 <!-- Adafruit [DRV2605L Haptic Controller Breakout](https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/downloads) -->
 
 
-### [Micro Servo](https://www.amazon.com/Miuzei-MG90S-Servo-Helicopter-Arduino/dp/B0BWJ26PX2/?th=1)]
+### [Micro Servo](https://www.amazon.com/Miuzei-MG90S-Servo-Helicopter-Arduino/dp/B0BWJ26PX2/?th=1)
 
 <img src="https://m.media-amazon.com/images/I/812KFZH-2-L.jpg" width="200" />
 
@@ -243,7 +243,7 @@ You'll need to solder header pins to to get started.
 * Rechargeable battery compatible with ESP32 battery jack
 * 2000mAh will provide battery power for several hours in non-optimized prototypes driving some actuation.
 
-### USB 5V Battery Bank [[link](https://www.amazon.com/Miady-Portable-Charger-5000mAh-Lightweight/dp/B08GLYSTLZ/ref=sr_1_3?crid=2KMYJFGW4VI5R&keywords=5v+battery+bank&qid=1690766952&sprefix=5v+battery+bank%2Caps%2C296&sr=8-3)]
+### [USB 5V Battery Bank](https://www.amazon.com/Miady-Portable-Charger-5000mAh-Lightweight/dp/B08GLYSTLZ/ref=sr_1_3?crid=2KMYJFGW4VI5R&keywords=5v+battery+bank&qid=1690766952&sprefix=5v+battery+bank%2Caps%2C296&sr=8-3)
 
 <img src="https://m.media-amazon.com/images/I/71P7CO9wXmL._AC_SX679_.jpg" width="200" />
 
@@ -255,7 +255,7 @@ You'll need to solder header pins to to get started.
 
 # Interconnects
 
-### STEMMA QT cable 50mm [[link](https://www.adafruit.com/product/4399)]
+### [STEMMA QT / Qwiic cable 50mm](https://www.adafruit.com/product/4399)
 
 <img src="https://cdn-shop.adafruit.com/970x728/4399-00.jpg" width="200" />
 
@@ -267,7 +267,7 @@ You'll need to solder header pins to to get started.
   - Yellow for SCL
 
 
-### USB-C to USB-C [[link](https://www.amazon.com/Monitor-Transfer-Charging-MacBook-Portable/dp/B0C9MGJM78/)]
+### [USB-C to USB-C](https://www.amazon.com/Monitor-Transfer-Charging-MacBook-Portable/dp/B0C9MGJM78/)
 
   <img src="https://m.media-amazon.com/images/I/71WJEF0fVZL._SL1500_.jpg" width="200" />
 
