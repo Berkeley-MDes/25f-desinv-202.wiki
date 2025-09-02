@@ -72,8 +72,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 * RGB LEDs have 3 LEDs in one physical package
 * Make your circuit pop with illumination!
 * Relay status of an ecosystem
-
-[RGB LED tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#rgb-led---3-in-1-gets-us-almost-all-the-colors-we-can-imagine)
+* [RGB LED tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#rgb-led---3-in-1-gets-us-almost-all-the-colors-we-can-imagine)
 
 
 ### USB-C to USB-B cable [[link](https://www.amazon.com/JXMOX-Printer-Compatible-Keyboard-Controller/dp/B0D3PP8WGL/)]
