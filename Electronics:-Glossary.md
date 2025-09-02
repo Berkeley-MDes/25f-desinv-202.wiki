@@ -75,7 +75,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 * [RGB LED tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#rgb-led---3-in-1-gets-us-almost-all-the-colors-we-can-imagine)
 
 
-### USB-C to USB-B cable [[link](https://www.amazon.com/JXMOX-Printer-Compatible-Keyboard-Controller/dp/B0D3PP8WGL/)]
+### [USB-C to USB-B cable](https://www.amazon.com/JXMOX-Printer-Compatible-Keyboard-Controller/dp/B0D3PP8WGL/)]
 
   <img src="https://m.media-amazon.com/images/I/71J2JgPsKCL._SL1500_.jpg" width="200" />
 
@@ -104,24 +104,28 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 
 # Intermediate/Advanced Sensors and Output
 
-### Accel/Gyro board [[link](https://www.adafruit.com/product/3886)]
+### Adafruit [MPU6050 Accelerometer and Gyroscope sensor](https://www.adafruit.com/product/3886)
 
 <img src="https://cdn-shop.adafruit.com/970x728/3886-05.jpg" width="200" />
 
-* Accelerometer
-* Gyroscope
-* 6 Degrees of freedom
+* Accelerometer - "can tell you which direction is down towards the Earth (by measuring gravity)"
+* Gyroscope - "can sense how fast the board is being twisted"
+* 6 Degrees of Freedom
+* Stemma QT/Qwiic compatible
+* Adafruit [MPU6050 6-DoF Accelerometer and Gyro](https://learn.adafruit.com/mpu6050-6-dof-accelerometer-and-gyro) tutorial
 
-### APDS9960: Light/Color/IR/Prox/Gesture Sensing [[link](https://www.adafruit.com/product/3595)]
+
+### Adafruit [APDS9960: Proximity, Light, RGB, and Gesture Sensor](https://www.adafruit.com/product/3595)]
 
 <img src="https://cdn-shop.adafruit.com/970x728/3595-06.jpg" width="200" />
 
 * Detects proximity
-* Light
-* RGB color
+* Detects light level
+* Detects RGB color
 * Rudimentary Gesture recognition
-* Stemma/QT compatible
-* 3.3v or 5v
+* Stemma QT/Qwiic compatible
+* Adafruit [APDS9960 breakout](https://learn.adafruit.com/adafruit-apds9960-breakout) tutorial
+
 
 # Sound Sensing 
 
@@ -153,6 +157,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 
 * 2x Qwiic Connection Ports
 * Built-in Vibration Motor
+* Stemma QT/Qwiic compatible
 * Sparkfun [Hookup Guide](https://learn.sparkfun.com/tutorials/qwiic-haptic-driver-da7280-hookup-guide)
 <!-- Adafruit [DRV2605L Haptic Controller Breakout](https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/downloads) -->
 
