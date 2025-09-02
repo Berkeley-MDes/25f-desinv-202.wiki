@@ -69,7 +69,7 @@ Additionally: Lady Ada's [tour](https://learn.adafruit.com/ladyadas-learn-arduin
 
 <img src="https://m.media-amazon.com/images/I/61MTVcF7sDL._AC_SL1300_.jpg" width="200" />
 
-* RGB LEDs have 3 LEDs in one physical package
+* 3 LEDs in one physical package (Red, Green, Blue)
 * Make your circuit pop with illumination!
 * Relay status of an ecosystem
 * [RGB LED tutorial](https://github.com/loopstick/ArduinoTutorial?tab=readme-ov-file#rgb-led---3-in-1-gets-us-almost-all-the-colors-we-can-imagine)
