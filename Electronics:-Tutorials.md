@@ -1,3 +1,9 @@
+## Introductory [Soldering]() Techniques
+
+- Colin's Lab (Adafruit) [link](https://www.youtube.com/watch?v=QKbJxytERvg)
+- oneTesla's tips [link](https://www.youtube.com/watch?v=Qps9woUGkvI)
+- JBC soldering tools quick tips [link](https://www.youtube.com/shorts/nPz37an_7ng)
+
 ## Introductory [Particle.io](https://www.particle.io/) Tutorials
 
 - Photon2: [Unboxing, Setup, & First Project](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/installation_compilation/p2_pw_tutorial/README.md)
