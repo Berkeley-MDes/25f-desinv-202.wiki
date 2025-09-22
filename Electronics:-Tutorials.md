@@ -1,9 +1,11 @@
 ## Introductory [Soldering](https://en.wikipedia.org/wiki/Soldering) Techniques
 
-- Colin's Lab (Adafruit) [link](https://www.youtube.com/watch?v=QKbJxytERvg)
+- Colin's Lab: Soldering (Adafruit) [link](https://www.youtube.com/watch?v=QKbJxytERvg)
+- Colin's Lab: Desoldering [link](https://www.youtube.com/watch?v=N_dvf45hN6Y)
 - oneTesla's tips [link](https://www.youtube.com/watch?v=Qps9woUGkvI)
+- oneTesla's tips on desoldering [link](https://www.youtube.com/watch?v=u-IBG74bmyA)
 - JBC soldering tools quick tips [link](https://www.youtube.com/shorts/nPz37an_7ng)
-- Desoldering: For when you may need to redo a joint [link](https://www.youtube.com/watch?v=u-IBG74bmyA)
+
 
 ---
 
