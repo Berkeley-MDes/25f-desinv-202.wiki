@@ -1,4 +1,4 @@
-## Introductory [Soldering]() Techniques
+## Introductory [Soldering](https://en.wikipedia.org/wiki/Soldering) Techniques
 
 - Colin's Lab (Adafruit) [link](https://www.youtube.com/watch?v=QKbJxytERvg)
 - oneTesla's tips [link](https://www.youtube.com/watch?v=Qps9woUGkvI)
