@@ -3,6 +3,7 @@
 - Colin's Lab (Adafruit) [link](https://www.youtube.com/watch?v=QKbJxytERvg)
 - oneTesla's tips [link](https://www.youtube.com/watch?v=Qps9woUGkvI)
 - JBC soldering tools quick tips [link](https://www.youtube.com/shorts/nPz37an_7ng)
+- Desoldering: For when you may need to redo a joint [link](https://www.youtube.com/watch?v=u-IBG74bmyA)
 
 ---
 
