@@ -9,7 +9,7 @@
 
 ---
 
-## General software links
+## Firmware links & bits
 
 **general coding practice**
 
