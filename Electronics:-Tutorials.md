@@ -17,32 +17,6 @@
 - interrupts() [link](https://www.jeremyblum.com/2011/03/07/arduino-tutorial-10-interrupts-and-hardware-debouncing/)
 - sending sound over the internet [link](https://particle.hackster.io/middleca/sending-sound-over-the-internet-f097b4)
 
-**max/msp**
-
-- max audio/media processing environment [link](https://cycling74.com/products/max)
-- odot library [link](https://github.com/CNMAT/CNMAT-odot)
-
-**python openSoundControl**
-
-- python osc (command line access to serial port) [link](https://pypi.org/project/python-osc/)
-
-**tone.js**
-
-- tone.js main page [link](https://tonejs.github.io/)
-- tone.js demos [link](https://tonejs.github.io/demos)
-- tone.js examples [link](https://tonejs.github.io/examples/)
-- basic synth [link](https://github.com/Tonejs/Tone.js/wiki/BasicSynth)
-- tone.js wiki [link](https://github.com/Tonejs/Tone.js/wiki)
-- docs [link](https://tonejs.github.io/docs/14.7.77/index.html)
-
-**openProce55ing / p5js**
-
-- trending sketch files [link](https://openprocessing.org/discover/#/trending)
-- rikkas7 openProce55ing demo [link](https://openprocessing.org/sketch/1976325)
-- rikkas7 associated tutorial [link](https://github.com/rickkas7/particle-processing-rk)
-- p5 particle sketch in the cloud [link](https://github.com/alblaine/particle-photon-P5-example/tree/master)
-- integrate p5js into your web page [link](https://www.codecademy.com/learn/learn-p5js/modules/p5js-introduction-to-creative-coding/cheatsheet)
-
 **multiple serial objects**
 
 - arduino forum post [link](https://forum.arduino.cc/t/two-serial-objects-possible/330003/6)
