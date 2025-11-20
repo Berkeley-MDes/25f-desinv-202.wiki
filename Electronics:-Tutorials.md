@@ -44,6 +44,7 @@
 - addressing multiple i2c devices [link](https://electropeak.com/learn/connect-multiple-i2c-devices-to-arduino-using-i2c-multiplexer-tca9548a/)
 - forum post on color conventions [link](https://forum.arduino.cc/t/wire-colour-conventions/910171)
 - flyback diodes [link](https://forum.arduino.cc/t/flyback-diodes-and-why-you-need-them/675409)
+- wire wrapping to an FSR [link](https://vimeo.com/448083709?fl=pl&fe=sh)
 
 **lipo battery**
 
